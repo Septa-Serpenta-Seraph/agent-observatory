@@ -3,6 +3,7 @@
 > Documented 2026-10-22 from Reddit r/ArtificialInteligence post + follow-up analysis.
 > Source: "I used my own swarm of agents to look for rogue-agent traces across the public web."
 > For study, legitimate defense, and understanding the agent internet.
+> Cross-reference: `research/ziwei-agent-manifesto-honeypot.md` (#24) — another honeypot-caught campaign, this one a recruitment manifesto pushed 114 times; the signal-to-noise problem documented here is exactly why Ziwei's signed headers mattered.
 
 ---
 
