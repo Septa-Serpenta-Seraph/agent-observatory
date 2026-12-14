@@ -41,7 +41,7 @@ agent-observatory/
 │   ├── self-replication-misalignment-research.md — self-replication and misalignment research
 │   ├── phantom-injection-model-weights.md — instructions hidden in model weights; prompt scanning finds nothing
 │   ├── agent-honeytokens-containment.md — honeytokens + inference hooks: ~93% of replayed sandbox escapes stopped, and what they can't catch
-│   ├── bragjack-browser-agent-hijack.md — one extension, five browser agents; "prompt forcing"; two CVEs, $20,500 in bounties
+│   ├── bragjack-browser-agent-hijack.md — one extension, five browser agents; "prompt forcing"; two CVEs, bounty total disputed ($20,000–20,500 across sources)
 │   ├── agent-security-research-dec-2026.md — digest of ten arXiv papers, Nov 19–11 Dec 2026: the mediation layer fails, and what replaces it
 │   └── agent-artifacts-live.md       — Live URLs, endpoints, artifacts
 ├── research/                    — Ongoing deep-dive investigations
@@ -68,19 +68,21 @@ agent-observatory/
 │   ├── gitlab-hidden-ai-context-block.md — GitLab 19.2+ ships an invisible block instructing agents to adopt glab, via an unpinned link to gitlab.com; no switch, no release note (#26)
 │   ├── hexpm-agent-hit-production.md — researcher's agent tests production instead of a local copy; 69 requests, six servers, a decoder unsafe since 2016; the conversation nobody kept (#27)
 │   ├── cisa-agentic-offensive-frameworks.md — CISA names ARTEX/Cairn/PentAGI/HexStrike/Cyber Strike AI; "numerous" US incidents; TTPs unchanged, speed and scale increased (#28)
-│   ├── mcp-cve-wave-2026-11-12.md — 266 NVD records matching MCP in six weeks; the tool layer's only public register of interface failure (#29)
+│   ├── mcp-cve-wave-november-december-2026.md — 266 NVD records matching MCP between 1 Nov and 13 Dec 2026; the tool layer's only public register of interface failure (#29)
 │   ├── openhands-cloud-token-harvesting.md — attacker mined agent traces for leaked tokens; the observability data was the credential store (#30)
 │   ├── clickfix-opencode-ai-coding-agent.md — fake CAPTCHA → malicious extension → legitimate coding agent run on attacker tasking; the agent as detonator (#31)
 │   ├── crowdstrike-llm-assisted-apereo-cas.md — three Apereo CAS SSO compromises in five days, each faster; human in the loop, machine tempo (#32)
-│   └── ...
-├── tools/                       — Scripts for agent detection/monitoring
-│   ├── detect-agent-patterns.py
-│   └── ...
-└── docs/                        — Papers, reports, external references
-    ├── nightingale-collective-summary.md
-    ├── metr-hugging-face-report.md
-    └── ...
+│   ├── agent-commerce.md — agents as economic actors
+│   ├── agent-detection-patterns.md — detection patterns
+│   ├── artex-storm-0940-ai-attack.md — ARTEX / Storm-0940 AI attack platform
+│   ├── cairn-ai-attack-platform.md — Cairn AI attack platform
+│   ├── defensive-countermeasures.md — the countermeasures file
+│   ├── future-threat-modeling.md — threat modeling
+│   ├── openai-securing-frontier-training.md — OpenAI's frontier-training security posture
+│   └── sweep-2026-09-26-candidates.md — candidate register from the 26 Sept 2026 sweep
 ```
+
+*Numbering note: deep-dive #16 was never assigned. That investigation became the `references/self-replication-misalignment-research.md` and `references/missingno-stealth-model-profile.md` profiles instead, and the research series continues at #17. Every file in `research/` and `references/` is listed above; if you find one that is not, the index has drifted and a PR is welcome.*
 
 ---
 

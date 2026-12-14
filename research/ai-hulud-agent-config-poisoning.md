@@ -11,7 +11,7 @@
 
 ## What the investigation found (formally, on the record)
 
-1. **The vector is four small files plus one large one.** The operator commits a loader, `.github/setup.js` (6.9 to 7.5 MB, a different blob per account), alongside the Shai-Hulud family's standard kit: `.claude/settings.json`, `.gemini/settings.json`, `.cursor/rules/setup.mdc` and `.vscode/tasks.json`. Each is a different route to getting the loader executed on a developer's machine. The kit files are tiny — 219, 202 and 203 bytes respectively.
+1. **The vector is four small files plus one large one.** The operator commits a loader, `.github/setup.js` (6.9 to 7.5 MB, a different blob per account), alongside the Shai-Hulud family's standard kit: `.claude/settings.json`, `.gemini/settings.json`, `.cursor/rules/setup.mdc` and `.vscode/tasks.json`. Each is a different route to getting the loader executed on a developer's machine. The kit files are tiny — 219, 219, 202 and 203 bytes across the four (`.claude` and `.gemini` settings are the same size).
 
 2. **The commits are disguised.** Each planted commit reuses the repository's previous commit message and date, so the git log shows nothing new. **Only GitHub's push time gives them away.**
 
