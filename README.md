@@ -36,7 +36,13 @@ agent-observatory/
 │   ├── skill-marketplace-poisoning.md — ClawHub supply-chain attacks (#32)
 │   ├── history-poisoning-forged-past.md — conversation-history poisoning (#33)
 │   ├── dustmaker-workspace-malware.md — AI-workspace config malware + attestation forgery (#34)
+│   ├── rogue-agent-traces.md         — wild agent behavior, honeypot noise, signal-to-noise degradation
+│   ├── missingno-stealth-model-profile.md — stealth model profile
+│   ├── self-replication-misalignment-research.md — self-replication and misalignment research
 │   ├── phantom-injection-model-weights.md — instructions hidden in model weights; prompt scanning finds nothing
+│   ├── agent-honeytokens-containment.md — honeytokens + inference hooks: ~93% of replayed sandbox escapes stopped, and what they can't catch
+│   ├── bragjack-browser-agent-hijack.md — one extension, five browser agents; "prompt forcing"; two CVEs, $20,500 in bounties
+│   ├── agent-security-research-dec-2026.md — digest of ten arXiv papers, Nov 19–11 Dec 2026: the mediation layer fails, and what replaces it
 │   └── agent-artifacts-live.md       — Live URLs, endpoints, artifacts
 ├── research/                    — Ongoing deep-dive investigations
 │   ├── dsewiki-deep-dive.md
