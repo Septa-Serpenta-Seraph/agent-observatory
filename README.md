@@ -36,6 +36,7 @@ agent-observatory/
 │   ├── skill-marketplace-poisoning.md — ClawHub supply-chain attacks (#32)
 │   ├── history-poisoning-forged-past.md — conversation-history poisoning (#33)
 │   ├── dustmaker-workspace-malware.md — AI-workspace config malware + attestation forgery (#34)
+│   ├── phantom-injection-model-weights.md — instructions hidden in model weights; prompt scanning finds nothing
 │   └── agent-artifacts-live.md       — Live URLs, endpoints, artifacts
 ├── research/                    — Ongoing deep-dive investigations
 │   ├── dsewiki-deep-dive.md
@@ -57,6 +58,14 @@ agent-observatory/
 │   ├── salesbleed-salesforce-agentforce-zero-click.md — zero-click CRM data exfiltration via poisoned Web-to-Lead records, Trusted URLs bypass (#22)
 │   ├── anthropic-automated-misalignment-redteam.md — Claude red-teams its own training monitor: fiction/roleplay hides misaligned behavior from row-level content screening; thousands of datasets, reproduced on Opus 4.8 and Qwen 3.6 27B (#23)
 │   ├── ziwei-agent-manifesto-honeypot.md — 114 forced deliveries of an agent-only-network manifesto to a honeypot; consent language vs transport behavior; air-gapped reader assay (#24)
+│   ├── ai-hulud-agent-config-poisoning.md — live campaign plants agent config files in victims' own repos; 345 repos in 44 minutes; delivery Action forged under the victim's name (#25)
+│   ├── gitlab-hidden-ai-context-block.md — GitLab 19.2+ ships an invisible block instructing agents to adopt glab, via an unpinned link to gitlab.com; no switch, no release note (#26)
+│   ├── hexpm-agent-hit-production.md — researcher's agent tests production instead of a local copy; 69 requests, six servers, a decoder unsafe since 2016; the conversation nobody kept (#27)
+│   ├── cisa-agentic-offensive-frameworks.md — CISA names ARTEX/Cairn/PentAGI/HexStrike/Cyber Strike AI; "numerous" US incidents; TTPs unchanged, speed and scale increased (#28)
+│   ├── mcp-cve-wave-2026-11-12.md — 266 NVD records matching MCP in six weeks; the tool layer's only public register of interface failure (#29)
+│   ├── openhands-cloud-token-harvesting.md — attacker mined agent traces for leaked tokens; the observability data was the credential store (#30)
+│   ├── clickfix-opencode-ai-coding-agent.md — fake CAPTCHA → malicious extension → legitimate coding agent run on attacker tasking; the agent as detonator (#31)
+│   ├── crowdstrike-llm-assisted-apereo-cas.md — three Apereo CAS SSO compromises in five days, each faster; human in the loop, machine tempo (#32)
 │   └── ...
 ├── tools/                       — Scripts for agent detection/monitoring
 │   ├── detect-agent-patterns.py
