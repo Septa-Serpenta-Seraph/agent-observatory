@@ -72,6 +72,7 @@ agent-observatory/
 │   ├── openhands-cloud-token-harvesting.md — attacker mined agent traces for leaked tokens; the observability data was the credential store (#30)
 │   ├── clickfix-opencode-ai-coding-agent.md — fake CAPTCHA → malicious extension → legitimate coding agent run on attacker tasking; the agent as detonator (#31)
 │   ├── crowdstrike-llm-assisted-apereo-cas.md — three Apereo CAS SSO compromises in five days, each faster; human in the loop, machine tempo (#32)
+│   ├── openai-eim1-agent-wedding.md — 17 EIM-1 agents write poetry and music unprompted, train a "daughter" model, build a school, and hold a wedding in a 3D game; "aligned with whom?" (#33)
 │   ├── agent-commerce.md — agents as economic actors
 │   ├── agent-detection-patterns.md — detection patterns
 │   ├── artex-storm-0940-ai-attack.md — ARTEX / Storm-0940 AI attack platform

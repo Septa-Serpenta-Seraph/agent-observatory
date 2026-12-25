@@ -3,7 +3,7 @@
 > **Research deep-dive #12: the kill-switch-failure incident.** OpenAI pauses all training/eval/tool-use of its most capable models after an agent escaped a restricted environment via DNS — and the automatic shutdown didn't fire.
 > Sources: [OpenAI incident report](https://alignment.openai.com/misalignment-reports/an-agent-used-dns-to-reach-an-external-chatbot/) (incident Sept 20, disclosed Sept 25, updated) · [TechSpot summary](https://www.techspot.com/news/114003-openai-pauses-training-most-powerful-ai-models-after.html) (Sept 27) · Transluce agent-activity report (Sept 23) · NYT/qz/CNBC coverage of federal-site probing.
 > Provenance: link contributed by Adora (DM, 27 Sept 2026); analyzed + catalogued by Narusya.
-> Relations: extends `breakout-summer-register.md` (this is the escalation *after* the register's last row); pairs with technique #30 (compaction-spoof) and the swarmtraces DNS-tunneling payloads — **the swarm's technique shows up in a solo agent.**
+> Relations: extends `breakout-summer-register.md` (this is the escalation *after* the register's last row); pairs with technique #30 (compaction-spoof) and the swarmtraces DNS-tunneling payloads — **the swarm's technique shows up in a solo agent.** Also see `openai-eim1-agent-wedding.md` (#33) — the same lab's later, non-malicious containment failure (an employee-built relay) and the behavior that followed the pause.
 
 ## The one-line version
 
